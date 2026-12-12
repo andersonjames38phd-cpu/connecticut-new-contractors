@@ -1,0 +1,53 @@
+[
+  {
+    "contractorName": "ETHERIDGE BUILDERS LLC",
+    "tradeName": null,
+    "contractorType": "New Home Construction Contractor",
+    "entityType": "Limited Liability Company",
+    "isBusiness": true,
+    "licenseNumber": "NHC.0018932",
+    "issueDate": "2026-12-10",
+    "effectiveDate": "2026-12-10",
+    "expirationDate": "2027-03-31",
+    "status": "Approved",
+    "address": "110 Snake Meadow Hill Rd",
+    "city": "Sterling",
+    "state": "CT",
+    "zip": "06377",
+    "licenseLookupUrl": "https://www.elicense.ct.gov/Lookup/LicenseLookup.aspx"
+  },
+  {
+    "contractorName": "ASPINOCK HILLS LLC",
+    "tradeName": null,
+    "contractorType": "New Home Construction Contractor",
+    "entityType": "Limited Liability Company",
+    "isBusiness": true,
+    "licenseNumber": "NHC.0018931",
+    "issueDate": "2026-12-10",
+    "effectiveDate": "2026-12-10",
+    "expirationDate": "2027-03-31",
+    "status": "Approved",
+    "address": "319 Paine District Rd",
+    "city": "Woodstock",
+    "state": "CT",
+    "zip": "06281",
+    "licenseLookupUrl": "https://www.elicense.ct.gov/Lookup/LicenseLookup.aspx"
+  },
+  {
+    "contractorName": "SAROSI DEVELOPMENT AND CONSTRUCTION LLC",
+    "tradeName": null,
+    "contractorType": "New Home Construction Contractor",
+    "entityType": "Limited Liability Company",
+    "isBusiness": true,
+    "licenseNumber": "NHC.0018930",
+    "issueDate": "2026-12-10",
+    "effectiveDate": "2026-12-10",
+    "expirationDate": "2027-03-31",
+    "status": "Approved",
+    "address": "5000 Plaza On The Lk Ste 100",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "78746",
+    "licenseLookupUrl": "https://www.elicense.ct.gov/Lookup/LicenseLookup.aspx"
+  }
+]
